@@ -1,1 +1,1 @@
-# 3-in-1-Smart-Waste-Seperator
+# 3-in-1-Smart-Waste-Seperator - Our project works on the principle of sensor-based automatic waste segregation. When waste is inserted, sensors identify its type. The Arduino Uno processes the sensor signals and controls the servo-operated flap. The flap directs the waste into the correct bin: metal, wet or dry. This reduces manual effort and makes waste management easier, cleaner and more efficient.
